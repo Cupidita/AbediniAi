@@ -1,0 +1,15 @@
+{
+  "name": "abedini-ai-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Abedini AI personal studio website",
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  }
+}
